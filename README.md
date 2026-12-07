@@ -52,6 +52,12 @@ We also strengthen soft skills even more with this project, such as communicatio
 
 In this project, we need to implement the Dining Philosophers problem using multithreading and mutexes. This problem is mainly used in the study of process scheduling and resource allocation.
 
+## Milestone 4 (C & C++ lang)
+
+### cube3D
+
+Cub3D is the final C project in 42’s common core. Developed in pair, it challenges us to build a basic raycaster inspired by Wolfenstein 3D (1992). The project involves parsing the map and asset information, including wall textures and floor and ceiling colors. For the bonus features, we added doors that open and close, a minimap, mouse support, and some animations.
+
 ## My Best Ressources
 
 1.	Peer-to-peer learning. (thank you all)
